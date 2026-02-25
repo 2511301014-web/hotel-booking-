@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Google Anti-Gravity Hotel Booking India — Find and book affordable, comfortable hotels across India with a seamless online experience." />
+  <title>Google Anti-Gravity Hotel Booking India</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#home" class="logo">
+        <div class="logo-icon">AG</div>
+        <div class="logo-text">Anti-Gravity <span class="highlight">Hotels</span></div>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#hotels">Hotels</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="home">
+    <!-- Decorative floating orbs -->
+    <div class="hero-orb hero-orb--blue"></div>
+    <div class="hero-orb hero-orb--red"></div>
+    <div class="hero-orb hero-orb--yellow"></div>
+    <div class="hero-orb hero-orb--green"></div>
+
+    <div class="hero-content">
+      <h1>Find Your <span class="gradient-text">Perfect Stay</span><br />Across India</h1>
+      <p>Experience comfort, affordability, and trust — all in one place. Discover thousands of handpicked hotels from the Himalayas to the Indian Ocean.</p>
+
+      <!-- Floating Search Box -->
+      <div class="search-box">
+        <form class="search-form" id="searchForm">
+          <div class="form-group">
+            <label for="searchCity">Location</label>
+            <select id="searchCity">
+              <option value="">All Cities</option>
+              <option value="Mumbai">Mumbai</option>
+              <option value="Delhi">Delhi</option>
+              <option value="Jaipur">Jaipur</option>
+              <option value="Goa">Goa</option>
+              <option value="Udaipur">Udaipur</option>
+              <option value="Bangalore">Bangalore</option>
+              <option value="Kerala">Kerala</option>
+              <option value="Shimla">Shimla</option>
+              <option value="Varanasi">Varanasi</option>
+              <option value="Kolkata">Kolkata</option>
+              <option value="Chennai">Chennai</option>
+              <option value="Agra">Agra</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="checkIn">Check-In</label>
+            <input type="date" id="checkIn" />
+          </div>
+          <div class="form-group">
+            <label for="checkOut">Check-Out</label>
+            <input type="date" id="checkOut" />
+          </div>
+          <div class="form-group">
+            <label for="guests">Guests</label>
+            <select id="guests">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5+ Guests</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-search">Search</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOTELS ========== -->
+  <section class="hotels" id="hotels">
+    <h2 class="section-title">Explore <span>Top Hotels</span></h2>
+    <p class="section-subtitle">Handpicked properties offering world-class hospitality across India's most loved destinations.</p>
+
+    <!-- Filters -->
+    <div class="filters">
+      <select id="filterCity">
+        <option value="">All Cities</option>
+        <option value="Mumbai">Mumbai</option>
+        <option value="Delhi">Delhi</option>
+        <option value="Jaipur">Jaipur</option>
+        <option value="Goa">Goa</option>
+        <option value="Udaipur">Udaipur</option>
+        <option value="Bangalore">Bangalore</option>
+        <option value="Kerala">Kerala</option>
+        <option value="Shimla">Shimla</option>
+        <option value="Varanasi">Varanasi</option>
+        <option value="Kolkata">Kolkata</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Agra">Agra</option>
+      </select>
+      <select id="filterRating">
+        <option value="">All Ratings</option>
+        <option value="5">5 Stars</option>
+        <option value="4">4+ Stars</option>
+        <option value="3">3+ Stars</option>
+      </select>
+      <select id="filterPrice">
+        <option value="">Any Price</option>
+        <option value="3000">Under ₹3,000</option>
+        <option value="5000">Under ₹5,000</option>
+        <option value="8000">Under ₹8,000</option>
+        <option value="15000">Under ₹15,000</option>
+      </select>
+      <button class="btn-filter" id="applyFilters">Apply Filters</button>
+    </div>
+
+    <!-- Hotel Cards Grid (dynamically rendered by JS) -->
+    <div class="hotel-grid" id="hotelGrid">
+      <!-- Cards injected by script.js -->
+    </div>
+  </section>
+
+  <!-- ========== DESTINATIONS (visual section) ========== -->
+  <section class="about" id="destinations">
+    <h2 class="section-title">Popular <span>Destinations</span></h2>
+    <p class="section-subtitle">India's most sought-after travel destinations, each with its own unique charm and character.</p>
+    <div class="about-cards">
+      <div class="about-card">
+        <div class="about-card-icon">🏖️</div>
+        <h4>Goa</h4>
+        <p>Sun-kissed beaches, vibrant nightlife, and Portuguese heritage — the ultimate coastal retreat.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">🏰</div>
+        <h4>Jaipur</h4>
+        <p>The Pink City — royal palaces, majestic forts, and a kaleidoscope of Rajasthani culture.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">🏔️</div>
+        <h4>Shimla</h4>
+        <p>The Queen of Hills — colonial charm, snow-capped peaks, and tranquil mountain escapes.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-card-icon">🌴</div>
+        <h4>Kerala</h4>
+        <p>God's Own Country — serene backwaters, lush greenery, and Ayurvedic wellness retreats.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about" style="background: var(--bg);">
+    <h2 class="section-title">About <span>Our Platform</span></h2>
+    <p class="section-subtitle">Empowering travellers with seamless, trustworthy hotel booking across India.</p>
+
+    <div class="about-content">
+      <p>
+        <strong>Google Anti-Gravity Hotel Booking India</strong> is a modern hotel discovery and booking platform designed to simplify travel planning for millions of domestic and international travellers exploring India. Our mission is to bridge the gap between travellers and quality accommodations — making the process intuitive, transparent, and delightful.
+      </p>
+      <p>
+        The Indian hospitality industry has witnessed exponential growth over the past decade, propelled by the rise of digital platforms and an increasingly connected population. With over 100 million hotel searches conducted online every year in India, travellers now expect instant access to verified listings, transparent pricing, and seamless booking experiences. Our platform addresses these expectations head-on by leveraging modern web technologies and data-driven design principles.
+      </p>
+      <p>
+        Technology lies at the heart of what we do. From intelligent search filters and real-time availability checks to responsive design that works flawlessly on mobile devices, we ensure that every touchpoint is engineered for ease and efficiency. By aggregating listings from trusted hotel partners across India's most popular destinations — from the beaches of Goa to the mountains of Shimla — we provide a comprehensive ecosystem for travel planning.
+      </p>
+      <p>
+        <strong>Our Vision:</strong> To become India's most trusted and user-friendly hotel booking platform, inspiring confident and joyful travel experiences for everyone.
+      </p>
+      <p>
+        <strong>Our Mission:</strong> To harness cutting-edge technology to deliver a seamless, transparent, and affordable hotel booking experience — one that respects the traveller's time, budget, and comfort while supporting the growth of India's vibrant hospitality sector.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <p class="section-subtitle">Have questions, feedback, or partnership enquiries? We'd love to hear from you.</p>
+
+    <div class="contact-wrapper">
+      <!-- Info Column -->
+      <div class="contact-info">
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📍</div>
+          <div>
+            <h4>Our Office</h4>
+            <p>123 Innovation Park, Sector 62, Noida, Uttar Pradesh, India</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📧</div>
+          <div>
+            <h4>Email Us</h4>
+            <p>support@antigravityhotels.in</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">📞</div>
+          <div>
+            <h4>Call Us</h4>
+            <p>+91 98765 43210</p>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon">🕐</div>
+          <div>
+            <h4>Working Hours</h4>
+            <p>Mon – Sat: 9:00 AM – 7:00 PM IST</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-card">
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="contactName" placeholder="Your Full Name" />
+          <span class="error-msg" id="errorName">Please enter your name.</span>
+
+          <input type="email" id="contactEmail" placeholder="Your Email Address" />
+          <span class="error-msg" id="errorEmail">Please enter a valid email address.</span>
+
+          <input type="tel" id="contactPhone" placeholder="Phone Number (10 digits)" />
+          <span class="error-msg" id="errorPhone">Please enter a valid 10-digit phone number.</span>
+
+          <textarea id="contactMessage" placeholder="Your Message"></textarea>
+          <span class="error-msg" id="errorMessage">Please enter your message.</span>
+
+          <button type="submit" class="btn-submit">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DISCLAIMER ========== -->
+  <section class="disclaimer">
+    <div class="disclaimer-content">
+      <h4>⚠️ Disclaimer</h4>
+      <p>This website is a frontend demonstration project. Real-time bookings require secure backend integration and payment gateway implementation. No actual hotel reservations are processed through this platform.</p>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo" style="color: #fff;">
+          <div class="logo-icon">AG</div>
+          <div class="logo-text">Anti-Gravity <span class="highlight">Hotels</span></div>
+        </a>
+        <p>Your gateway to discovering India's finest hotels. Comfort, trust, and technology — all in one seamless experience.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#hotels">Hotels</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#!">Privacy Policy</a>
+        <a href="#!">Terms &amp; Conditions</a>
+        <a href="#!">Cookie Policy</a>
+        <a href="#!">Cancellation Policy</a>
+      </div>
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#!" class="social-icon" aria-label="Facebook">📘</a>
+          <a href="#!" class="social-icon" aria-label="Twitter">🐦</a>
+          <a href="#!" class="social-icon" aria-label="Instagram">📸</a>
+          <a href="#!" class="social-icon" aria-label="LinkedIn">💼</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Google Anti-Gravity Hotel Booking India. All rights reserved. A frontend demonstration project.</p>
+    </div>
+  </footer>
+
+  <!-- ========== BOOKING MODAL ========== -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <div class="modal-icon">✓</div>
+      <h2>Booking Confirmed!</h2>
+      <p>Your reservation has been successfully placed.</p>
+      <div class="booking-details" id="bookingDetails">
+        <!-- Injected by JS -->
+      </div>
+      <p style="font-size: 0.82rem; color: var(--text-light);">A confirmation email has been sent (simulated).</p>
+      <button class="btn-modal-close" id="closeModal">Close</button>
+    </div>
+  </div>
+
+  <!-- ========== CONTACT SUCCESS MODAL ========== -->
+  <div class="modal-overlay" id="contactModal">
+    <div class="modal">
+      <div class="modal-icon">✉️</div>
+      <h2>Message Sent!</h2>
+      <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+      <button class="btn-modal-close" id="closeContactModal">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
